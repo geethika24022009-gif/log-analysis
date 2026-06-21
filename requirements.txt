@@ -1,0 +1,7 @@
+# This project intentionally uses only the Python standard library
+# (configparser, re, smtplib, subprocess, ipaddress, argparse, logging,
+# unittest), so there is nothing to install for the core tool to run.
+#
+# This file is kept as a placeholder/convention so future optional
+# dependencies (e.g. a YAML config loader, or a packaging tool) have
+# an obvious place to go.
